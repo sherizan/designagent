@@ -84,6 +84,9 @@ export default function RootLayout({
             .
           </p>
           <p className="flex gap-6">
+            <Link href="/compare" className="transition-colors hover:text-on-surface">
+              Compare with Figma MCP
+            </Link>
             <a href={FIGMA_PLUGIN_URL} target="_blank" rel="noreferrer" className="transition-colors hover:text-on-surface">
               Figma plugin
             </a>
