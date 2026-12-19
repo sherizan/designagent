@@ -42,7 +42,7 @@ const TOOLS: Record<string, ToolGroup[]> = {
         { name: "create_text", blurb: "Create a text node — font loading handled automatically." },
         { name: "create_rectangle", blurb: "Create a rectangle." },
         { name: "create_ellipse", blurb: "Create an ellipse." },
-        { name: "html_to_design", blurb: "Render HTML into real Figma layers — flex (with wrap) and grid (with fr tracks and spans) become Auto Layout and grid frames; matching colors and text bind to your variables and styles." },
+        { name: "html_to_design", blurb: "Render HTML, or a running app by URL (localhost or live, at several widths), into real Figma layers — flex and grid become Auto Layout and grid frames; matching colors and text bind to your variables and styles." },
       ],
     },
     {
