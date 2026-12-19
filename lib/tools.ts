@@ -18,11 +18,11 @@ const TOOLS: Record<string, ToolGroup[]> = {
     {
       label: "Read & inspect",
       tools: [
-        { name: "status", blurb: "Bridge check — connected file, current page, and what's selected." },
+        { name: "status", blurb: "Confirm the bridge, see the file, page and selection, and what you changed by hand since Claude last looked." },
         { name: "get_spec", blurb: "Structured UI spec (hierarchy, tokens, layout, text) of the selection as JSON — or of any nodeId, capped by depth." },
         { name: "list_variables_and_styles", blurb: "The file's variable collections (with default values), modes, and paint/text/effect styles — the vocabulary to reuse." },
         { name: "get_design_md", blurb: "Export the selection as a DESIGN.md spec, ready to build from." },
-        { name: "list_page_nodes", blurb: "Top-level nodes on the current page — find frames by name or position." },
+        { name: "list_page_nodes", blurb: "List the current page's frames, or search every layer by name, type or text." },
         { name: "take_screenshot", blurb: "Render the selection or page to a PNG so Claude can see the result." },
         { name: "export_asset", blurb: "Write nodes to real SVG/PNG files in the project — icons, logos, illustrations, even inside nested instances. Animated frames export as MP4, WebM, or GIF (beta)." },
         { name: "console_logs", blurb: "The plugin's captured console output, for debugging." },
